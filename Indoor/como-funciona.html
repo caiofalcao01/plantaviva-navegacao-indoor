@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Como funciona | PlantaViva</title>
+    <meta name="description" content="Wayfinding indoor da PlantaViva: orienta&#231;&#227;o acess&#237;vel para shoppings, sem beacons e sem rastrear o visitante.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="como">
+    <a class="skip" href="#main">Pular para o conte&#250;do</a>
+    <header class="nav">
+        <div class="wrap">
+            <a class="nav-brand" href="index.html" aria-label="PlantaViva - in&#237;cio">
+                <span class="nav-brand-mark" aria-hidden="true">P</span>
+                <b>PlantaViva</b>
+            </a>
+            <nav id="primary-nav" aria-label="Principal">
+                <a href="index.html" data-page="inicio">In&#237;cio</a>
+                <a href="como-funciona.html" data-page="como">Como funciona</a>
+                <a href="demonstracao.html" data-page="simulador">Demonstra&#231;&#227;o</a>
+                <a href="acessibilidade-privacidade.html" data-page="seguranca">Acessibilidade e privacidade</a>
+                <a href="planos.html" data-page="planos">Planos</a>
+                <a href="faq.html" data-page="faq">FAQ</a>
+                <a href="contato.html" data-page="contato">Contato</a>
+                <a class="btn mobile-cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+                <span>Menu</span>
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <a class="btn cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+        </div>
+    </header>
+    <main id="main">
+<section id="como">
+            <div class="wrap">
+                <h2>Como funciona</h2>
+                <div class="card photo-feature">
+                    <img src="assets/images/corredor-shopping.jpg" alt="Corredores internos de um shopping com vários pisos e lojas" loading="lazy">
+                    <div>
+                        <span class="tag">A orientação começa no ambiente real</span>
+                        <h3>Do piso físico à rota digital</h3>
+                        <p>Plantas, lojas e acessos são convertidos em um mapa simples, pesquisável e atualizado pelo painel.</p>
+                    </div>
+                </div>
+                <div class="grid3 pv-inline-08">
+                    <div class="card">
+                        <h3>1. Origem</h3>
+                        <p>O visitante lê o QR do ponto ou escolhe onde está.</p>
+                    </div>
+                    <div class="card">
+                        <h3>2. Destino</h3>
+                        <p>Busca ou categoria. Quem precisa liga “Sem escadas”.</p>
+                    </div>
+                    <div class="card">
+                        <h3>3. Percurso</h3>
+                        <p>Segue o próximo passo no mapa. Ao chegar, confirma e a loja vira a nova origem.</p>
+                    </div>
+                </div>
+                <div class="card pv-inline-01">
+                    <p class="pv-inline-02"><b>Regra de ouro:</b> a API decide o caminho (Dijkstra sobre o grafo do
+                        shopping); o Blender decide a geometria 3D; o catálogo versionado garante que os dois concordam.
+                    </p>
+                </div>
+                <div class="scroll card pv-inline-01">
+                    <table>
+                        <caption class="pv-inline-03">Comparativo qualitativo
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th>Eixo</th>
+                                <th>Totem estático</th>
+                                <th>Beacons/antenas</th>
+                                <th>Navegação Indoor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hardware</td>
+                                <td>Totem</td>
+                                <td>Antenas e baterias</td>
+                                <td>QR impresso</td>
+                            </tr>
+                            <tr>
+                                <td>Atualização</td>
+                                <td>Reedição da arte</td>
+                                <td>Depende do sistema</td>
+                                <td>Painel, revisão a cada 2 s</td>
+                            </tr>
+                            <tr>
+                                <td>Rota sem escadas</td>
+                                <td>Geralmente não</td>
+                                <td>Varia</td>
+                                <td>Sim, sem certificar o prédio</td>
+                            </tr>
+                            <tr>
+                                <td>Privacidade</td>
+                                <td>Não se aplica</td>
+                                <td>Tende a rastrear</td>
+                                <td>Sem trilha de localização</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+<section id="imagens">
+            <div class="wrap">
+                <h2>O produto em imagens</h2>
+                <p class="lead">Três telas que resumem a experiência. Ilustrações do Mini Shopping, demonstração do
+                    projeto.</p>
+                <div class="grid3">
+                    <div class="card shot"><svg viewBox='0 0 200 250' role='img' aria-label='Celular lendo um QR Code'>
+                            <rect x='30' y='8' width='140' height='234' rx='22' fill='var(--sf)' stroke='var(--p)'
+                                stroke-width='4' />
+                            <rect x='55' y='50' width='90' height='90' rx='8' fill='var(--se)' />
+                            <g fill='var(--p)'>
+                                <rect x='64' y='59' width='24' height='24' />
+                                <rect x='112' y='59' width='24' height='24' />
+                                <rect x='64' y='107' width='24' height='24' />
+                                <rect x='96' y='91' width='10' height='10' />
+                                <rect x='112' y='107' width='10' height='10' />
+                                <rect x='126' y='121' width='10' height='10' />
+                            </g>
+                            <path d='M50 150h100' stroke='var(--or)' stroke-width='3' class='pulse' />
+                            <rect x='55' y='172' width='90' height='30' rx='8' fill='var(--ac)' /><text x='100' y='192'
+                                text-anchor='middle' class="pv-inline-04">Estou aqui</text>
+                        </svg>
+                        <h3>Leia o QR do ponto</h3>
+                        <p>Sem app obrigatório no web. A origem vem do QR, da escolha manual ou da chegada confirmada.
+                        </p>
+                    </div>
+                    <div class="card shot"><svg viewBox='0 0 200 250' role='img'
+                            aria-label='Rota passando pelo elevador'>
+                            <rect x='10' y='20' width='180' height='210' rx='12' fill='var(--se)' />
+                            <path d='M40 200H100V150' stroke='var(--ro)' stroke-width='6' fill='none' class='draw' />
+                            <path d='M100 150V90' stroke='var(--vi)' stroke-width='6' stroke-dasharray='6 6'
+                                fill='none' />
+                            <path d='M100 90H160' stroke='var(--ro)' stroke-width='6' fill='none' class='draw' />
+                            <circle cx='40' cy='200' r='10' fill='var(--or)' stroke='#fff' stroke-width='3' />
+                            <rect x='150' y='80' width='20' height='20' fill='var(--de)' stroke='#fff'
+                                stroke-width='3' />
+                            <rect x='88' y='120' width='24' height='24' rx='4' fill='var(--vi)' /><text x='100' y='137'
+                                text-anchor='middle' class="pv-inline-05">E</text><text x='100' y='112'
+                                text-anchor='middle'>Elevador</text>
+                        </svg>
+                        <h3>Rota sem escadas</h3>
+                        <p>Usa só trechos cadastrados como acessíveis. Não certifica a acessibilidade do prédio.</p>
+                    </div>
+                    <div class="card shot"><svg viewBox='0 0 200 250' role='img'
+                            aria-label='Painel com trechos interditados'>
+                            <rect x='10' y='20' width='180' height='210' rx='12' fill='var(--sf)' stroke='var(--bd)' />
+                            <g><text x='24' y='55'>Escada rolante</text>
+                                <rect x='120' y='40' width='56' height='22' rx='11' fill='var(--da)' /><text x='148'
+                                    y='55' text-anchor='middle' class="pv-inline-05">Bloq.</text>
+                            </g>
+                            <g><text x='24' y='100'>Elevador</text>
+                                <rect x='120' y='85' width='56' height='22' rx='11' fill='var(--ok)' /><text x='148'
+                                    y='100' text-anchor='middle' class="pv-inline-05">Ativo</text>
+                            </g>
+                            <g><text x='24' y='145'>Loja Moda 02</text>
+                                <rect x='120' y='130' width='56' height='22' rx='11' fill='var(--wa)' /><text x='148'
+                                    y='145' text-anchor='middle' class="pv-inline-05">Manut.</text>
+                            </g><text x='24' y='195' class='mono'>Revisão a cada 2 s</text>
+                        </svg>
+                        <h3>Painel auditável</h3>
+                        <p>Cada alteração exige motivo e fica registrada, com opção de restaurar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p>PlantaViva &#183; <a href="mailto:comercial@plantaviva.com.br">comercial@plantaviva.com.br</a> &#183;
+                <a href="https://wa.me/5511994140706" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+            <p><a href="contato.html">Contato</a> &#183; <a href="transparencia.html">Transpar&#234;ncia t&#233;cnica</a> &#183;
+                <a href="privacidade.html">Privacidade</a></p>
+            <p>Marcas e lojas desta p&#225;gina s&#227;o fict&#237;cias. Dados do Mini Shopping, demonstra&#231;&#227;o do projeto.</p>
+        </div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+</body>
+</html>

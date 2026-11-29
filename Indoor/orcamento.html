@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Or&#231;amento | PlantaViva</title>
+    <meta name="description" content="Wayfinding indoor da PlantaViva: orienta&#231;&#227;o acess&#237;vel para shoppings, sem beacons e sem rastrear o visitante.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="orcamento">
+    <a class="skip" href="#main">Pular para o conte&#250;do</a>
+    <header class="nav">
+        <div class="wrap">
+            <a class="nav-brand" href="index.html" aria-label="PlantaViva - in&#237;cio">
+                <span class="nav-brand-mark" aria-hidden="true">P</span>
+                <b>PlantaViva</b>
+            </a>
+            <nav id="primary-nav" aria-label="Principal">
+                <a href="index.html" data-page="inicio">In&#237;cio</a>
+                <a href="como-funciona.html" data-page="como">Como funciona</a>
+                <a href="demonstracao.html" data-page="simulador">Demonstra&#231;&#227;o</a>
+                <a href="acessibilidade-privacidade.html" data-page="seguranca">Acessibilidade e privacidade</a>
+                <a href="planos.html" data-page="planos">Planos</a>
+                <a href="faq.html" data-page="faq">FAQ</a>
+                <a href="contato.html" data-page="contato">Contato</a>
+                <a class="btn mobile-cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+                <span>Menu</span>
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <a class="btn cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+        </div>
+    </header>
+    <main id="main">
+<section id="orcamento">
+            <div class="wrap">
+                <h2>Solicite sua demonstração personalizada</h2>
+                <p class="lead">Conte um pouco sobre o seu estabelecimento e receba um plano indicado, uma estimativa promocional e benefícios exclusivos de implantação.</p>
+                <form class="card f pv-inline-13" id="qf" novalidate>
+                    <label for="tp">Tipo de estabelecimento</label><select id="tp">
+                        <option>Shopping</option>
+                        <option>Centro comercial/outlet</option>
+                        <option>Hospital/clínica</option>
+                        <option>Universidade/campus</option>
+                        <option>Aeroporto/terminal</option>
+                        <option>Feira/evento</option>
+                        <option>Outro</option>
+                    </select>
+                    <label for="pi">Número de pisos</label><input type="number" id="pi" min="1" max="20" value="2">
+                    <label for="en">Número de entradas</label><input type="number" id="en" min="1" max="30" value="1">
+                    <fieldset>
+                        <legend>Acessos verticais</legend>
+                        <div class="chk"><input type="checkbox" id="va1" checked><label for="va1">Escada rolante</label>
+                        </div>
+                        <div class="chk"><input type="checkbox" id="va2" checked><label for="va2">Elevador</label></div>
+                        <div class="chk"><input type="checkbox" id="va3"><label for="va3">Escada comum ou rampa</label>
+                        </div>
+                    </fieldset>
+                    <div class="chk"><input type="checkbox" id="d3"><label for="d3">Quero maquete 3D</label></div>
+                    <label for="em">E-mail corporativo</label><input type="email" id="em" aria-describedby="eme"><span
+                        class="err-msg" id="eme" role="alert"></span>
+                    <div class="chk"><input type="checkbox" id="cs"><label for="cs">Autorizo contato comercial sobre
+                            este orçamento (finalidade única; política de privacidade: [A DEFINIR]).</label></div><span
+                        class="err-msg" id="cse" role="alert"></span>
+                    <input class="hp" type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <button class="btn cta pv-inline-14" type="submit">Gerar resumo técnico</button>
+                </form>
+                <div class="card pv-inline-15" id="sum" tabindex="-1" hidden></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p>PlantaViva &#183; <a href="mailto:comercial@plantaviva.com.br">comercial@plantaviva.com.br</a> &#183;
+                <a href="https://wa.me/5511994140706" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+            <p><a href="contato.html">Contato</a> &#183; <a href="transparencia.html">Transpar&#234;ncia t&#233;cnica</a> &#183;
+                <a href="privacidade.html">Privacidade</a></p>
+            <p>Marcas e lojas desta p&#225;gina s&#227;o fict&#237;cias. Dados do Mini Shopping, demonstra&#231;&#227;o do projeto.</p>
+        </div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/orcamento.js" defer></script>
+</body>
+</html>

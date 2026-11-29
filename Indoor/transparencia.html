@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Transpar&#234;ncia t&#233;cnica | PlantaViva</title>
+    <meta name="description" content="Wayfinding indoor da PlantaViva: orienta&#231;&#227;o acess&#237;vel para shoppings, sem beacons e sem rastrear o visitante.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="transparencia">
+    <a class="skip" href="#main">Pular para o conte&#250;do</a>
+    <header class="nav">
+        <div class="wrap">
+            <a class="nav-brand" href="index.html" aria-label="PlantaViva - in&#237;cio">
+                <span class="nav-brand-mark" aria-hidden="true">P</span>
+                <b>PlantaViva</b>
+            </a>
+            <nav id="primary-nav" aria-label="Principal">
+                <a href="index.html" data-page="inicio">In&#237;cio</a>
+                <a href="como-funciona.html" data-page="como">Como funciona</a>
+                <a href="demonstracao.html" data-page="simulador">Demonstra&#231;&#227;o</a>
+                <a href="acessibilidade-privacidade.html" data-page="seguranca">Acessibilidade e privacidade</a>
+                <a href="planos.html" data-page="planos">Planos</a>
+                <a href="faq.html" data-page="faq">FAQ</a>
+                <a href="contato.html" data-page="contato">Contato</a>
+                <a class="btn mobile-cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+                <span>Menu</span>
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <a class="btn cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+        </div>
+    </header>
+    <main id="main">
+<section id='transparencia' class='pg' hidden>
+            <div class='wrap'><span class='tag'>Transparência técnica</span>
+                <h1>O que está validado e o que a implantação fecha com você</h1>
+                <p class='lead'>Mostramos os limites do projeto com clareza. Isso faz parte do produto.</p>
+                <div class='flow pv-inline-16'>
+                    <div class='card'>
+                        <h3>API</h3>
+                        <p>Decide o caminho (Dijkstra sobre o grafo).</p>
+                    </div>
+                    <div class='card pv-inline-17'>
+                        <h3>Catálogo versionado</h3>
+                        <p>Garante que API e maquete concordam.</p>
+                    </div>
+                    <div class='card pv-inline-18'>
+                        <h3>Blender</h3>
+                        <p>Decide a geometria 3D (GLB com Draco).</p>
+                    </div>
+                </div>
+                <details open>
+                    <summary>Ainda a validar no local</summary>
+                    <p>Leitura óptica real do QR e câmera, caminhada, leitor de tela em aparelho real (TalkBack e
+                        VoiceOver), rede móvel e desempenho no aparelho-alvo. Apps Android/iOS compilam e usam 2D, mas
+                        ainda sem teste em aparelho físico.</p>
+                </details>
+                <details>
+                    <summary>Limites técnicos conhecidos</summary>
+                    <p>MySQL homologado via CI, não localmente. Limites de uso por processo, não globais. Painel por
+                        chave, sem papéis granulares. Migrações próprias, sem Alembic. Dependências com vulnerabilidades
+                        conhecidas a tratar antes de uma implantação pública. Hospedagem e domínio ainda não definidos.
+                    </p>
+                </details>
+                <details>
+                    <summary>O que a implantação inclui para fechar essas lacunas</summary>
+                    <p>Atualização e hardening de dependências, homologação do MySQL, definição de hospedagem, chaves
+                        individuais por administrador e ensaio físico no seu local.</p>
+                </details>
+                <details>
+                    <summary>Stack</summary>
+                    <p>FastAPI e SQLAlchemy (SQLite na demo, MySQL em produção), painel em React e Vite, visitante em
+                        Expo, three e React Three Fiber, fonte IBM Plex.</p>
+                </details>
+                <details>
+                    <summary>Acessibilidade</summary>
+                    <p>Rota sem escadas não certifica a acessibilidade normativa do estabelecimento. A navegação é
+                        simulação de percurso e não mede o deslocamento real.</p>
+                </details>
+                <p class="pv-inline-06"><a class='btn cta' href='contato.html'>Falar com a gente</a></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p>PlantaViva &#183; <a href="mailto:comercial@plantaviva.com.br">comercial@plantaviva.com.br</a> &#183;
+                <a href="https://wa.me/5511994140706" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+            <p><a href="contato.html">Contato</a> &#183; <a href="transparencia.html">Transpar&#234;ncia t&#233;cnica</a> &#183;
+                <a href="privacidade.html">Privacidade</a></p>
+            <p>Marcas e lojas desta p&#225;gina s&#227;o fict&#237;cias. Dados do Mini Shopping, demonstra&#231;&#227;o do projeto.</p>
+        </div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+</body>
+</html>

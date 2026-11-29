@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Demonstra&#231;&#227;o | PlantaViva</title>
+    <meta name="description" content="Wayfinding indoor da PlantaViva: orienta&#231;&#227;o acess&#237;vel para shoppings, sem beacons e sem rastrear o visitante.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="simulador">
+    <a class="skip" href="#main">Pular para o conte&#250;do</a>
+    <header class="nav">
+        <div class="wrap">
+            <a class="nav-brand" href="index.html" aria-label="PlantaViva - in&#237;cio">
+                <span class="nav-brand-mark" aria-hidden="true">P</span>
+                <b>PlantaViva</b>
+            </a>
+            <nav id="primary-nav" aria-label="Principal">
+                <a href="index.html" data-page="inicio">In&#237;cio</a>
+                <a href="como-funciona.html" data-page="como">Como funciona</a>
+                <a href="demonstracao.html" data-page="simulador">Demonstra&#231;&#227;o</a>
+                <a href="acessibilidade-privacidade.html" data-page="seguranca">Acessibilidade e privacidade</a>
+                <a href="planos.html" data-page="planos">Planos</a>
+                <a href="faq.html" data-page="faq">FAQ</a>
+                <a href="contato.html" data-page="contato">Contato</a>
+                <a class="btn mobile-cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+                <span>Menu</span>
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <a class="btn cta" href="orcamento.html">Solicitar demonstra&#231;&#227;o</a>
+        </div>
+    </header>
+    <main id="main">
+<section id="simulador">
+            <div class="wrap">
+                <h2>Experimente o Mini Shopping</h2>
+                <p class="note"><b>Demonstração ilustrativa com grafo simplificado.</b> No produto, a rota é calculada
+                    pela API. Aqui o Dijkstra roda no seu navegador. <b>Modo demonstração — posição simulada.</b></p>
+                <div class="card photo-feature pv-inline-08">
+                    <img src="assets/images/checkin.jpg" alt="Cliente realizando atendimento por meio de um dispositivo móvel" loading="lazy">
+                    <div>
+                        <span class="tag">Experiência digital no ponto físico</span>
+                        <h3>Oriente sem depender de uma central</h3>
+                        <p>O visitante pode iniciar a rota pelo celular, escolher o destino e receber instruções claras em poucos passos.</p>
+                    </div>
+                </div>
+                <div class="sim">
+                    <div class="card">
+                        <h3>Visitante</h3>
+                        <label for="org">Onde estou (leitura de QR simulada)</label><select id="org"></select>
+                        <label for="dst">Para onde vou</label><select id="dst"></select>
+                        <div class="row pv-inline-09"><button class="btn" id="acc" aria-pressed="false">Rota
+                                sem escadas</button><button class="btn" id="v3d" aria-pressed="false">Vista 3D
+                                inclinada</button></div>
+                        <p class="note pv-inline-10" id="loc"></p>
+                        <div class="status" id="st" role="status" aria-live="polite"></div>
+                        <ol class="steps" id="steps" aria-label="Instruções"></ol>
+                        <div class="row"><button class="btn" id="nx">Próximo passo</button><button class="btn cta"
+                                id="go">Iniciar navegação (simulação)</button><button class="btn" id="arr">Cheguei ao
+                                destino</button><button class="btn" id="cnl">Cancelar rota</button></div>
+                        <div class="row pv-inline-11"><button class="btn" id="f3">Simular falha do 3D</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Operador</h3>
+                        <label for="why">Motivo (3 a 240 caracteres, obrigatório)</label><input type="text" id="why"
+                            maxlength="240" placeholder="Ex.: manutenção programada" aria-describedby="whyh">
+                        <span class="err-msg" id="whyh" role="alert"></span>
+                        <div class="row pv-inline-09"><button class="btn" data-op="esc"
+                                aria-pressed="false">Interditar escada rolante</button><button class="btn"
+                                data-op="elev" aria-pressed="false">Interditar elevador</button><button class="btn"
+                                data-op="cafe" aria-pressed="false">Fechar Café Central</button><button class="btn"
+                                data-op="moda2" aria-pressed="false">Loja Moda 02 em manutenção</button></div>
+                        <h3 class="pv-inline-01">Histórico e falhas</h3>
+                        <ul class="log" id="log">
+                            <li class="note">Nenhuma alteração.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card pv-inline-01">
+                    <div class="legend" aria-label="Legenda"><span><svg class="sw" viewBox="0 0 14 14">
+                                <circle cx="7" cy="7" r="6" fill="var(--or)" />
+                            </svg>Origem (círculo)</span><span><svg class="sw" viewBox="0 0 14 14">
+                                <rect x="1" y="1" width="12" height="12" fill="var(--de)" />
+                            </svg>Destino (quadrado)</span><span><svg class="sw" viewBox="0 0 14 14">
+                                <rect y="5" width="14" height="4" fill="var(--ro)" />
+                            </svg>Rota</span><span><svg class="sw" viewBox="0 0 14 14">
+                                <path d="M1 1l12 6-12 6z" fill="var(--vi)" />
+                            </svg>Acessos entre pisos</span></div>
+                    <div class="maps" id="maps">
+                        <div>
+                            <h4 class="pv-inline-12">Mezanino</h4><svg class="floor" id="fM" viewBox="0 0 600 300"
+                                role="img" aria-label="Planta do Mezanino"></svg>
+                        </div>
+                        <div>
+                            <h4 class="pv-inline-12">Térreo</h4><svg class="floor" id="fT" viewBox="0 0 600 300"
+                                role="img" aria-label="Planta do Térreo"></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<dialog id="dlg" aria-labelledby="dt">
+            <h3 id="dt">Destino indisponível</h3>
+            <p id="dm"></p>
+            <div class="row"><button class="btn cta" id="dy">Traçar mesmo assim</button><button class="btn"
+                    id="dn">Cancelar</button></div>
+        </dialog>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p>PlantaViva &#183; <a href="mailto:comercial@plantaviva.com.br">comercial@plantaviva.com.br</a> &#183;
+                <a href="https://wa.me/5511994140706" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+            <p><a href="contato.html">Contato</a> &#183; <a href="transparencia.html">Transpar&#234;ncia t&#233;cnica</a> &#183;
+                <a href="privacidade.html">Privacidade</a></p>
+            <p>Marcas e lojas desta p&#225;gina s&#227;o fict&#237;cias. Dados do Mini Shopping, demonstra&#231;&#227;o do projeto.</p>
+        </div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/simulador.js" defer></script>
+</body>
+</html>
